@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chilled Windows</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body style="margin:0; background:black; color:white; display:flex; align-items:center; justify-content:center; height:100vh; flex-direction:column; font-family:sans-serif;">
+
+<h1>Chilled Windows</h1>
+<p>Fake system simulation</p>
+
+<button style="font-size:20px; padding:15px 30px;">
+  Download APK
+</button>
+
+</body>
+</html>
